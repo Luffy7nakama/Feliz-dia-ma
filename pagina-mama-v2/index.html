@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Cumpleaños Mami 🌷</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-petals" id="petals"></div>
+
+<!-- ===================== SCREEN 1: CONTRASEÑA ===================== -->
+<div class="screen active" id="gate">
+  <div class="gate-card" id="gate-card">
+    <div class="gate-eyebrow">Solo para ti</div>
+    <div class="gate-heart">💌</div>
+    <h1 class="gate-title">Para mi Mami</h1>
+    <p class="gate-sub">Esta página guarda una sorpresa especial.<br>Ingresa la contraseña para abrirla.</p>
+    <input type="text" id="pw-input" placeholder="Contraseña" autocomplete="off">
+    <button class="gate-btn" id="pw-btn">Abrir mi regalo 🎁</button>
+    <div class="gate-error" id="pw-error"></div>
+  </div>
+</div>
+
+<!-- ===================== REVEAL AL DESBLOQUEAR ===================== -->
+<div class="screen" id="reveal">
+  <div class="reveal-inner">
+    <div class="reveal-glow"></div>
+    <div class="reveal-title">¡Feliz Cumpleaños<br>Mami! 🎉</div>
+    <p class="reveal-sub">Preparé algo especial para ti…</p>
+    <button class="reveal-btn" id="continue-btn">Ver mi sorpresa →</button>
+  </div>
+</div>
+
+<!-- ===================== SCREEN 2: PÁGINA PRINCIPAL ===================== -->
+<div class="screen" id="main">
+
+  <div class="hero">
+    <div class="hero-eyebrow">Hoy es tu día</div>
+    <h1 class="hero-title">Feliz Cumpleaños <span>Mami</span></h1>
+    <p class="hero-sub">Este rinconcito lo hice solo para ti, con todo el amor que me cabe</p>
+  </div>
+
+  <section>
+    <div class="section-label">De mi corazón</div>
+    <h2 class="section-title">Una cartita para ti</h2>
+    <div class="heart-divider"><span>♡</span></div>
+    <div class="letter-wrap">
+      <div class="letter-glow"></div>
+      <div class="letter">
+        <span class="letter-corner tl">✦</span>
+        <div class="letter-quote-mark">❝</div>
+        <div class="letter-text" id="letter-text">
+          <!-- La carta se escribe en JavaScript, ver LETTER_TEXT más abajo en el código -->
+        </div>
+        <div class="letter-divider"><span>♡</span></div>
+        <div class="letter-signature"><span class="heart-beat">🤍</span> Con todo mi amor</div>
+        <span class="letter-corner br">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">Palabras para ti</div>
+    <h2 class="section-title">Todo lo que quiero decirte</h2>
+    <div class="heart-divider"><span>♡</span></div>
+    <div class="quotes-wrap" id="quotes-wrap">
+      <!-- Las frases se generan con JavaScript, ver la lista QUOTES más abajo en el código -->
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">Recuerdos</div>
+    <h2 class="section-title">Nuestros momentos</h2>
+    <div class="heart-divider"><span>♡</span></div>
+
+    <!-- ============================================================
+         CÓMO AGREGAR TUS FOTOS:
+         Reemplaza cada bloque de abajo por este código, cambiando
+         "RUTA_O_LINK_DE_TU_FOTO.jpg" por el link o archivo real:
+
+         <div class="photo-slot">
+           <img src="RUTA_O_LINK_DE_TU_FOTO.jpg" style="display:block">
+         </div>
+    ============================================================= -->
+   <div class="gallery" id="gallery">
+  <div class="photo-slot"><img src="imagen/Ima1.jpeg" style="display:block"></div>
+  <div class="photo-slot"><img src="imagen/Image2.jpg" style="display:block"></div>
+  <div class="photo-slot"><img src="imagen/Image3.jpg" style="display:block"></div>
+  <div class="photo-slot"><img src="imagen/Image4.jpg" style="display:block"></div>
+  <div class="photo-slot"><img src="imagen/Imagen5.jpg" style="display:block"></div>
+  <div class="photo-slot"><img src="imagen/Imagen6.jpg" style="display:block"></div>
+</div>
+  </section>
+
+  <section>
+    <div class="surprise-zone" id="surprise-zone">
+      <div class="section-label">Un regalito más</div>
+      <h2 class="section-title" style="margin-bottom:26px;">¿Lista para tu sorpresa?</h2>
+      <button id="surprise-btn">Aprieta tu sorpresa 🎁</button>
+
+      <div class="surprise-result" id="surprise-result">
+        <div class="surprise-scene">
+          <span class="item">🎂</span>
+          <span class="item">🌷</span>
+          <span class="item">🎈</span>
+          <span class="item">🌸</span>
+        </div>
+        <p class="surprise-msg">
+          FELIZ CUMPLEAÑOS MAMI, ERES LA MEJOR MADRE DEL MUNDO. TE DESEO LO MEJOR
+          Y QUE SIEMPRE TE VOY A QUERER Y ESTARÉ A TU LADO ❤️
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>Hecho con todo mi amor, para ti mami 🤍</footer>
+</div>
+
+<!-- ============================================================
+     CÓMO AGREGAR TU MÚSICA:
+     Cambia el link dentro de src="..." por el link directo de tu
+     canción (debe terminar en .mp3 o .ogg). También puedes subir
+     un archivo mp3 a la misma carpeta que este archivo y poner
+     solo su nombre, por ejemplo: src="mi-cancion.mp3"
+============================================================= -->
+<audio id="bg-music" loop preload="auto">
+  <source src="music/tu ma.mp3" type="audio/mpeg">
+</audio>
+<button id="music-toggle" title="Música">🎵</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
